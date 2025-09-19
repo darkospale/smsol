@@ -1,0 +1,6 @@
+name: "smsol"
+type: module
+description: "Searchable Multi select option list"
+core_version_requirement: ^9 || ^10 || ^11
+package: Custom
+configure: smsol.sol_settings

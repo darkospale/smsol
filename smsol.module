@@ -1,0 +1,17 @@
+<?php
+
+/**
+ * @file
+ * Primary module hooks for smsol module.
+ */
+
+/**
+ * Implements hook_page_attachments().
+ */
+function smsol_page_attachments(array &$attachments) {
+  $attachments['#attached']['library'][] = 'smsol/solGlobal';
+  $listID = Drupal::config('smsol.settings')->get('sollist');
+  $attachments['#attached']['drupalSettings']['searchwithoptionlist'] = [
+    'solSettings' => $listID,
+  ];
+}

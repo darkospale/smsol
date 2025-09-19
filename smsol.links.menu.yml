@@ -1,0 +1,6 @@
+smsol.sol_settings:
+  title: Searchable Option List configuration
+  parent: system.admin_config_system
+  route_name: smsol.sol_settings
+  description: Searchable Option List configuration Form  Change select list Selectors.
+  weight: 10

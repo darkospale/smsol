@@ -1,0 +1,7 @@
+smsol.sol_settings:
+  path: "/admin/config/system/sol-settings"
+  defaults:
+    _title: "Searchable Option List configuration"
+    _form: 'Drupal\smsol\Form\SolSettingsForm'
+  requirements:
+    _permission: "administer site configuration"

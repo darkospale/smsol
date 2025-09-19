@@ -1,0 +1,9 @@
+solGlobal:
+  css:
+    base:
+      css/sol.css: {}
+  js:
+    js/sol.js: {}
+    js/searchwithoptionlist.js: {}
+  dependencies:
+    - core/drupal
